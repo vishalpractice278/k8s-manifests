@@ -19,7 +19,13 @@ spec:
     spec:
       containers:
         - name: springboot-demo
-          image: vishal278305/springboot-demo:28
+          image: vishal278305/springboot-demo:29
 
           ports:
             - containerPort: 8081
+
+          envFrom:
+            - configMapRef:
+                name: springboot-config
+            - secretRef:
+                name: springboot-secret

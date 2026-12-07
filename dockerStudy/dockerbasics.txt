@@ -1,0 +1,11 @@
+
+Hello, I want to write something here. I want to prepare for day off interview so for that reason.
+Q.) what is docker ? 
+-> Doctor is the open source platform for running the application and developing it mince docker 
+ Doctor contains all prerequisite to run the application like application code runtime environment, 
+ conflict file libraries, and dependency so it is very lightweight platform to run the applicationis
+ a containerization platform. We can use do container to package the application and drawn inside in 
+ isolated environment so container contains the all prerequisite which we need to run the application 
+ like application code dependency Doctor contains all prerequisite to run the application like 
+ application code runtime environment, conflict file libraries, and dependency so it is very lightweight
+  platform to run the application
